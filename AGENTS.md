@@ -9,3 +9,7 @@
 - Preserve existing conventions.
 - Prefer small, focused changes.
 - Do not introduce dependencies without approval.
+
+## Dos and don'ts
+
+- Avoid excessive comments. Also, if the code is self-descriptive, do not add comments at all.
