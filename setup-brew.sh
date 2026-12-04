@@ -21,6 +21,7 @@ brew install \
     mole \
     neovim \
     node \
+    rex-app \
     ripgrep \
     tree-sitter-cli \
     webp \
