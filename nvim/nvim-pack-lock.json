@@ -10,7 +10,7 @@
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "copilot.lua": {
-      "rev": "59403aefb11f2522217ac3926c9f262a2cf789d8",
+      "rev": "3ff6dea04cb514b4031430c5c7c9ab17c6f89e17",
       "src": "https://github.com/zbirenbaum/copilot.lua"
     },
     "gitsigns.nvim": {
