@@ -10,11 +10,11 @@
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "copilot.lua": {
-      "rev": "3ff6dea04cb514b4031430c5c7c9ab17c6f89e17",
+      "rev": "6b47f917629df67daaf8219248f93df942a5657c",
       "src": "https://github.com/zbirenbaum/copilot.lua"
     },
     "gitsigns.nvim": {
-      "rev": "68ba77c0a12f4b9527fa74fb6be9a34358a88bf3",
+      "rev": "3a807e2df9b8cf65997d49d41842d6229b484eed",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "lazydev.nvim": {
@@ -30,7 +30,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "e20f228837f8c18e5df54305f801d85f18142b73",
+      "rev": "0c217d265e70fa769ddd4f86d2d147134ed315a4",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "nvim-lint": {
@@ -38,7 +38,7 @@
       "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-treesitter": {
-      "rev": "d3b72927d068ca6d30a7e2abf2eea660a14414a9",
+      "rev": "5cd21b87616e532f40c0dea11ec35b42e3301d17",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },
