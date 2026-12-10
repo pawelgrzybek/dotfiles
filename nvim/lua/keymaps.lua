@@ -25,6 +25,10 @@ vim.keymap.set("n", "<C-k>", "<C-w>k", { desc = "Move to window above" })
 vim.keymap.set("n", "<C-l>", "<C-w>l", { desc = "Move to right window" })
 vim.keymap.set("n", "<C-q>", "<C-w>q", { desc = "Close window" })
 
+vim.keymap.set("n", "<M-q>", function()
+	vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace("nvim.multicursor"), 0, -1)
+end, { desc = "Clear multicursors" })
+
 -- Tabs navigation with Ctrl+HL
 vim.keymap.set("n", "<C-S-t>", ":tabnew<CR>", { desc = "New tab" })
 vim.keymap.set("n", "<C-S-h>", ":tabprevious<CR>", { desc = "Move to previous tab" })

@@ -1,5 +1,5 @@
 command = /opt/homebrew/bin/fish
-macos-option-as-alt = left
+macos-option-as-alt = true
 
 font-family = JetBrains Mono
 font-style = Regular
