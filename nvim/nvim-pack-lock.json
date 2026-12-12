@@ -6,15 +6,15 @@
       "version": "1.0.0 - 2.0.0"
     },
     "conform.nvim": {
-      "rev": "3b3a6a296e1bb25ae31d7f41db53be7913a3ed82",
+      "rev": "a4938f667f36de219b97becb363c6d2296150ef2",
       "src": "https://github.com/stevearc/conform.nvim"
     },
     "copilot.lua": {
-      "rev": "6b47f917629df67daaf8219248f93df942a5657c",
+      "rev": "e32af8b7a41e3fc8f57e6735d3a75973b32bbab1",
       "src": "https://github.com/zbirenbaum/copilot.lua"
     },
     "gitsigns.nvim": {
-      "rev": "c932f605baf74156ecfd2f6de4e498cdb815e310",
+      "rev": "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "lazydev.nvim": {
@@ -30,7 +30,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "040748f045a874174257a79a5cb3ac3e4d74e3bf",
+      "rev": "074335cd1d1877d67b4458c3b6a149bb606bfe75",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "nvim-lint": {
@@ -47,7 +47,7 @@
       "src": "https://github.com/windwp/nvim-ts-autotag"
     },
     "oil.nvim": {
-      "rev": "b01b38ee78db96404c139f6c8f50a44be55fe66e",
+      "rev": "a4f13bead0adbae0744ed8b9920144c9852e8a0f",
       "src": "https://github.com/stevearc/oil.nvim"
     },
     "oktheme.nvim": {
@@ -63,7 +63,7 @@
       "src": "https://github.com/pawelgrzybek/siema.nvim"
     },
     "snacks.nvim": {
-      "rev": "e620d0144be6c3fba16026e94a98d4a56d56f1d1",
+      "rev": "c3c86b1f7bd0b5da81f04d6a36b137ae50f2f44e",
       "src": "https://github.com/folke/snacks.nvim"
     }
   }
