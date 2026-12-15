@@ -14,3 +14,9 @@ end, {})
 vim.api.nvim_create_user_command("Yolo", function()
 	vim.pack.update()
 end, {})
+
+vim.api.nvim_create_user_command("YoloForReal", function()
+	vim.pack.update(nil, {
+		force = true,
+	})
+end, {})
