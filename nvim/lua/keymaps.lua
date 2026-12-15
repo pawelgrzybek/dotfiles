@@ -29,18 +29,9 @@ vim.keymap.set("n", "<M-q>", function()
 	vim.api.nvim_buf_clear_namespace(0, vim.api.nvim_create_namespace("nvim.multicursor"), 0, -1)
 end, { desc = "Clear multicursors" })
 
--- Tabs navigation with Ctrl+HL
-vim.keymap.set("n", "<C-S-t>", ":tabnew<CR>", { desc = "New tab" })
-vim.keymap.set("n", "<C-S-h>", ":tabprevious<CR>", { desc = "Move to previous tab" })
-vim.keymap.set("n", "<C-S-l>", ":tabnext<CR>", { desc = "Move to next tab" })
-vim.keymap.set("n", "<C-s-q>", ":tabclose<CR>", { desc = "Close tab" })
-
 -- Copy/paste to system clipboard
 vim.keymap.set("v", "<leader>y", '"+y')
 vim.keymap.set("v", "<leader>p", '"+p')
-
--- Select all
-vim.keymap.set("n", "<leader>a", "ggVG")
 
 -- Diagnostic keymaps
 vim.keymap.set("n", "<leader>d", function()
