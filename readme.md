@@ -22,3 +22,11 @@ Claude Code stores MCP servers in `~/.claude.json`, which isn't practical to tra
 claude mcp add --transport http mdn -s user https://mcp.mdn.mozilla.net/
 claude mcp add safari-mcp-stp -s user -- "/Applications/Safari Technology Preview.app/Contents/MacOS/safaridriver" --mcp
 ```
+
+# Neovim shortcuts I never remember but I need them all the time (this section changes often, it is useless to you but super useful to me)
+
+- `tabnew` - command to create a new tab
+- `tabclose` - command to close a tab
+- `Q` - add a multicursor
+- `q=` - toggle multicurosr follow mode
+- `a-q` - clear all multicursors
