@@ -30,7 +30,7 @@
       "src": "https://github.com/mason-org/mason.nvim"
     },
     "mini.nvim": {
-      "rev": "e94284c2a9f0aeda0b3f84c2f60b34b871e07ac7",
+      "rev": "0ba9b9911720938f22d7c0bbdd6fd116888f6ddd",
       "src": "https://github.com/nvim-mini/mini.nvim"
     },
     "nvim-lint": {
@@ -38,7 +38,7 @@
       "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-treesitter": {
-      "rev": "7691d6af4e970f33c80369e25bd151c62b21d04d",
+      "rev": "adb5e8f64e96dd372bc77aab5fdab6bc7544fef0",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },
