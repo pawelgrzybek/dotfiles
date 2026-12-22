@@ -27,7 +27,7 @@ vim.opt.termguicolors = false
 vim.opt.undofile = true
 vim.o.fillchars = "eob: "
 vim.o.nrformats = "blank"
-vim.o.sessionoptions = "blank,buffers,curdir,folds,help,localoptions,tabpages,terminal,winsize"
+vim.o.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,terminal,winsize"
 
 -- Sets how neovim will display certain whitespace characters in the editor.
 vim.opt.list = true

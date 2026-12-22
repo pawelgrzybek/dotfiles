@@ -53,9 +53,9 @@ require("snacks").setup({
 			main = {
 				layout = {
 					box = "horizontal",
-					width = 0.9,
+					width = 0.94,
 					min_width = 120,
-					height = 0.9,
+					height = 0.94,
 					{
 						box = "vertical",
 						border = "single",
@@ -102,6 +102,12 @@ require("snacks").setup({
 						return kind ~= "Package"
 					end, symbol_kinds),
 				},
+			},
+			lsp_references = {
+				format = function(item, picker)
+					return require("snacks.picker.format").filename(item, picker)
+				end,
+				formatters = { file = { min_width = 200 } },
 			},
 			explorer = {
 				hidden = true,
