@@ -2,6 +2,8 @@
 -- Keep this list in sync with the LSP and conform.nvim configs.
 local ensure_installed = {
 	"astro-language-server",
+	"css-lsp",
+	"css-variables-language-server",
 	"emmet-language-server",
 	"eslint_d",
 	"gopls",

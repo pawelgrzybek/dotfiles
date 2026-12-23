@@ -54,6 +54,8 @@ vim.diagnostic.config({
 vim.lsp.enable({
 	"astro",
 	"buf_ls",
+	"cssls",
+	"css_variables",
 	"emmet_language_server",
 	"gopls",
 	"lua_ls",
