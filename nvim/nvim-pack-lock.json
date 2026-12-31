@@ -38,7 +38,7 @@
       "src": "https://github.com/mfussenegger/nvim-lint"
     },
     "nvim-treesitter": {
-      "rev": "799ee3486d9d11f809252d3674a621964c91d9c1",
+      "rev": "cd617932b93b88306d0e54dfd74b1b79e94ab17a",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter",
       "version": "'main'"
     },
