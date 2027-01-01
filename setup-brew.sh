@@ -34,6 +34,7 @@ brew install --cask \
     claude-code \
     codex \
     copilot-cli \
+    discord \
     docker-desktop \
     figma \
     firefox \
